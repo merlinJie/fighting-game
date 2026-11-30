@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#171c25">
+  <title>Cinder Circuit | Rivet vs Ember</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <main aria-label="Cinder Circuit fighting game">
+    <canvas id="arena" width="1280" height="800" aria-label="Rivet versus Ember, local two-player fighting arena"></canvas>
+    <nav aria-label="Match controls">
+      <button type="button" id="audio" title="Toggle synthesized audio" aria-label="Enable sound" aria-pressed="false"><span class="speaker" aria-hidden="true">◖))</span> <span id="audio-label">SOUND OFF</span></button>
+      <button type="button" id="menu" title="Match menu (Escape)">MENU <span aria-hidden="true">≡</span></button>
+    </nav>
+    <button type="button" id="start" class="primary">PLAY MATCH <span aria-hidden="true">▶</span></button>
+    <dialog id="options" aria-labelledby="menu-title">
+      <h1 id="menu-title">Match paused</h1>
+      <p id="match-info">First to two rounds wins.</p>
+      <table><thead><tr><th>Move</th><th>Rivet · P1</th><th>Ember · P2</th></tr></thead><tbody>
+        <tr><td>Move</td><td>A / D</td><td>← / →</td></tr><tr><td>Jump / block</td><td>W / S</td><td>↑ / ↓</td></tr>
+        <tr><td>Light / heavy</td><td>F / G</td><td>Num 1 / 2</td></tr><tr><td>Special</td><td>H</td><td>Num 3</td></tr>
+      </tbody></table>
+      <div class="actions"><button id="resume">Resume</button><button id="restart">New match</button></div>
+    </dialog>
+    <div id="announcement" role="status" aria-live="polite"></div>
+  </main>
+  <script src="js/stage.js"></script>
+  <script src="js/fighter.js"></script>
+  <script src="js/audio.js"></script>
+  <script src="js/input.js"></script>
+  <script src="js/game.js"></script>
+</body>
+</html>
